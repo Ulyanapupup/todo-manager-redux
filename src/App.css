@@ -1,0 +1,135 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;  /* промежуток между элементами */
+  margin-bottom: 20px;
+}
+
+.task-form input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.task-form button {
+  padding: 8px 16px;
+  background-color: #4e8abb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #393f96;
+}
+
+/* Убираем маркеры списка и добавляем отступы */
+.task-item {
+  list-style: none;  /* убирает черные точки */
+  padding: 10px;
+  margin: 5px 0;     /* отступы между задачами */
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;  /* текст слева, кнопка справа */
+  align-items: center;
+  border: 1px solid #dadada;
+}
+
+.task-item span {
+  cursor: pointer;
+  flex: 1;  /* занимает все доступное место */
+  margin-right: 10px;  /* отступ от кнопки */
+}
+
+.task-item button {
+  padding: 5px 10px;
+  background-color: #d3493f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  min-width: 70px;  /* фиксированная ширина кнопки */
+}
+
+.task-item button:hover {
+  background-color: #a83c34;
+}
+
+.category-filter {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.category-btn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background-color: #f8f9fa;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.category-btn:hover {
+  background-color: #e9ecef;
+}
+
+.clear-btn {  /* сам элемент с классом clear-btn */
+  padding: 5px 10px;
+  background-color: #ebebeb;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 17px;
+  min-width: 70px;
+}
+
+.clear-btn:hover {
+  background-color: #b3b3b3;
+}
+
